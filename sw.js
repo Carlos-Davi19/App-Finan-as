@@ -2,10 +2,10 @@
 // Os dados do usuário não passam por aqui; ficam no IndexedDB.
 // Cada versão publica app.js e styles.css com a versão no endereço (?v=...), então uma
 // versão nova nunca reaproveita o arquivo antigo.
-const VERSAO = '0.12.1-mx9addmr';
+const VERSAO = '0.12.2-mx9bp4r7';
 const CACHE = `financas-${VERSAO}`;
 const ARQUIVOS = ['./', 'index.html', `app.js?v=${VERSAO}`, `styles.css?v=${VERSAO}`, 'manifest.webmanifest',
-  'icons/favicon-64.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
+  'icons/cdm-favicon-64.png', 'icons/cdm-192.png', 'icons/cdm-512.png', 'icons/cdm-apple-180.png'];
 
 self.addEventListener('install', (e) => {
   // cache: 'reload' busca no servidor, ignorando cópias guardadas pelo navegador.
