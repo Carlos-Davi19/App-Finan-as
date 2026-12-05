@@ -2,7 +2,7 @@
 // Os dados do usuário não passam por aqui; ficam no IndexedDB.
 // Cada versão publica app.js e styles.css com a versão no endereço (?v=...), então uma
 // versão nova nunca reaproveita o arquivo antigo.
-const VERSAO = '0.13.1-mx9c7opx';
+const VERSAO = '0.14.0-mxaii0kl';
 const CACHE = `financas-${VERSAO}`;
 const ARQUIVOS = ['./', 'index.html', `app.js?v=${VERSAO}`, `styles.css?v=${VERSAO}`, 'manifest.webmanifest',
   'icons/cdm-favicon-64.png', 'icons/cdm-192.png', 'icons/cdm-512.png', 'icons/cdm-apple-180.png'];
